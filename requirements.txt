@@ -1,0 +1,3 @@
+# No se requieren bibliotecas externas de Python.
+# Tkinter forma parte de la distribución habitual de Python.
+# FFmpeg y FFprobe deben instalarse en el sistema operativo.
